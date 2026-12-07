@@ -1,5 +1,7 @@
 # Installation
 
+> **Deprecated:** install [Dxcufgb's Reminders](https://github.com/dxcufgb/FoundryVTT-reminders/wiki) instead. The steps below are only for worlds that still use Death Trigger Alerts.
+
 In Foundry: **Add-on Modules → Install Module**, paste this link into **Manifest URL** at the bottom, and click **Install**:
 
 ```
